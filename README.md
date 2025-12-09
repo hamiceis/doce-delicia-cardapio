@@ -2,7 +2,7 @@
 
 Cardápio digital moderno e responsivo para confeitaria artesanal, com carrinho de compras e integração com WhatsApp para pedidos.
 
-![Preview](https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?q=80&w=800&auto=format&fit=crop)
+![Preview](./assets/pic-project.jpg)
 
 ---
 
